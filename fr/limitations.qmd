@@ -1,22 +1,12 @@
 ---
 title: "Limites et sources manquantes"
-pagetitle: "Limites et sources manquantes – Canada–Haïti : corpus des discours et politiques officiels"
-title-prefix: ""
 lang: fr
 ---
 
-La conservation et l’accessibilité publique des documents officiels varient selon les institutions et les périodes. Les interfaces de recherche changent, les index historiques peuvent être incomplets et certaines publications anciennes ne disposent plus d’une page officielle reliée. Une lacune de récupération indique une couverture manquante plutôt que l’absence d’une activité ou d’une documentation canadienne pertinente.
+La conservation, la numérisation et l’accès public aux documents officiels sont inégaux. Une lacune du corpus concerne la couverture documentaire. Des activités canadiennes peuvent avoir eu lieu au cours de périodes sans document retenu. La composition par institution, genre et route d’archive influe sur les comparaisons temporelles. Une variation apparente des discours ou des activités peut refléter une évolution de ce qui a été publié, conservé ou repéré.
 
-La symétrie entre les langues officielles est incomplète. Certains organismes ne fournissent qu’une version linguistique accessible, tandis que certaines publications historiques sont inséparablement bilingues. Les versions anglaise et française peuvent aussi employer des formulations différentes. Leur regroupement dépend donc de liens ou d’identifiants faisant autorité; les contreparties manquantes demeurent visibles plutôt que d’être déduites de la ressemblance des titres.
+Certains documents sont accessibles dans une seule langue officielle ou sous forme bilingue indissociable. Les formulations peuvent différer d’une langue à l’autre. La mise en page, la qualité des images et les erreurs d’extraction peuvent obscurcir le sens, notamment dans les documents historiques à plusieurs colonnes. Les dates peuvent correspondre à une publication, à un événement ou à une mise à jour de page. Les dates incertaines limitent l’attribution à une période.
 
-La qualité de la reconnaissance optique de caractères et de l’extraction de texte varie. Les numérisations composées d’images, les colonnes parlementaires complexes, les textes endommagés et les archives page par page peuvent masquer les en-têtes, les dates, le contexte ou des formulations pertinentes. Les dates de publication ne sont pas toujours disponibles, surtout pour les pages historiques ou continuellement mises à jour; les dates incertaines demeurent explicites. Une date de modification de page n’est pas traitée comme une date de publication.
+Les expressions configurées et les règles de contexte peuvent manquer des concepts implicites ou formulés autrement. La révision humaine examine le sens des propositions dans leur contexte. Un document sans concept confirmé peut contenir des preuves pertinentes. Une vérification exploratoire peut signaler des cas à réviser. Estimer le rappel demanderait un protocole de validation distinct.
 
-Les institutions diffèrent quant à la longueur, au genre et à la fréquence de leurs publications, ainsi qu’à leurs pratiques de numérisation et d’archivage. Ces différences influencent la visibilité documentaire et la distribution apparente des institutions, familles, concepts et engagements. La visibilité dans le corpus n’équivaut pas à l’importance, à l’effort ou à l’activité gouvernementale.
-
-L’attribution institutionnelle désigne l’organisme officiel qui publie ou produit le document, et non tous les organismes ou acteurs associés à l’action documentée. Les familles documentaires simplifient nécessairement des publications qui peuvent combiner plusieurs fonctions, même si plusieurs familles sont attribuées lorsque plusieurs domaines sont représentés de manière substantielle.
-
-Le codage conceptuel et spatial dépend de formulations explicites configurées. La correspondance contextuelle et la révision humaine réduisent les faux positifs, mais des concepts implicites peuvent ne pas être détectés, les traductions peuvent employer des expressions différentes et une ROC médiocre peut produire des faux négatifs. L’absence d’un concept confirmé ne prouve pas que l’idée sous-jacente est absente du document.
-
-Le tableau des engagements constitue une couche analytique révisée plutôt qu’un inventaire exhaustif ou une mesure de l’intensité de l’intervention. Le regroupement de documents sous un même engagement peut masquer des variations documentaires, tandis que la séparation des actions exige une preuve officielle explicite. Des dates absentes ou approximatives influencent le positionnement, et la période d’un mandat international peut différer de celle de la participation canadienne. La chronologie seule n’établit pas la causalité.
-
-Cette ressource appuie le jugement scientifique, mais ne remplace pas la consultation du document officiel lié avant toute citation.
+Les sources officielles reflètent le point de vue et la fonction de l’institution émettrice ou de la personne à qui les propos sont attribués. Les engagements sélectionnés décrivent des actions étayées par les documents disponibles. Leur densité dépend des preuves documentaires et des choix de codage. Consultez le document original et son contexte avant d’utiliser un extrait comme preuve.

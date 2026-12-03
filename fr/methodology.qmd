@@ -1,110 +1,46 @@
 ---
 title: "Méthodologie"
-pagetitle: "Méthodologie – Canada–Haïti : corpus des discours et politiques officiels"
-title-prefix: ""
 lang: fr
 ---
 
-## Objet et portée du corpus
+## Périmètre et sélection
 
-Un corpus longitudinal qui examine comment les institutions officielles canadiennes ont représenté Haïti et cadré la sécurité et l’intervention canadiennes dans le pays de 1991 à 2026. Il réunit des documents de politique publique, des publications parlementaires, des documents militaires et policiers, des déclarations diplomatiques, des publications sur le développement, des sanctions et des documents budgétaires afin de retracer l’évolution des récits et des pratiques de sécurité et d’intervention.
+Ce corpus documentaire raisonné, longitudinal et évolutif étudie la manière dont les institutions publiques canadiennes décrivent, débattent et mènent des actions en matière de sécurité et d’intervention en Haïti entre 1991 et 2026. La population visée comprend les documents officiels canadiens qui éclairent substantiellement cet engagement. Les documents accessibles sont ceux qui ont été conservés et peuvent être consultés publiquement. Les documents découverts sont les pistes repérées par les routes institutionnelles configurées (index, archives, catalogues et API) ou par des compléments documentaires ciblés. Les documents retenus sont les publications récupérées dont le contenu sur Haïti est substantiel et dont l’inclusion a été validée par une personne. Les notices servent au repérage. L’inclusion est indépendante des mots-clés sécuritaires et du codage conceptuel. Distinguer la population visée de la couverture observée rend explicite l’incertitude des comparaisons (Biber 1993; King, Keohane et Verba 1994; Bowen 2009).
 
-L’unité documentaire est la publication officielle ou la séance parlementaire, et non une page numérisée isolée. L’inclusion n’exige aucun concept analytique. Un document entre dans le corpus lorsque son contenu substantiel développe une politique ou une action canadienne, une opération ou une mission, une aide, une sanction, une activité diplomatique, un témoignage, une recommandation ou une évaluation officielle significative concernant Haïti. Le corpus porte donc sur la sécurité et l’intervention plutôt que sur l’ensemble des relations Canada–Haïti.
+Les institutions et les familles documentaires éclairent différents volets de l’engagement canadien. Les débats, témoignages et rapports parlementaires documentent la délibération et le contrôle. Les politiques de défense et les dossiers militaires et policiers renseignent sur les mandats et les activités. Les déclarations diplomatiques et les stratégies régionales expriment des positions et des engagements. Les publications de développement documentent les programmes et leur appréciation. Les documents sur les sanctions et les finances renseignent sur les instruments réglementaires et budgétaires. Un document peut relever de plusieurs familles. La route de découverte, l’institution émettrice, la famille et le type documentaire précis sont consignés séparément.
 
-## Sources officielles, repérage et récupération
+## Documents, preuves et dates
 
-Le repérage est limité aux listes, archives, catalogues, systèmes de recherche et interfaces de programmation officiels canadiens configurés. Les résultats de recherche et les notices de catalogue servent de pistes plutôt que de documents du corpus : le document officiel doit être récupéré, appartenir à la période étudiée et satisfaire au critère de contenu substantiel sur Haïti. Le texte HTML ou PDF est extrait localement, tandis que les résultats et les échecs de récupération demeurent consignés dans les diagnostics. Les URL directes, pages de repérage, URL composantes, formats et métadonnées de récupération sont conservés pour établir la provenance.
+Le document logique constitue l’unité de gestion. Les versions linguistiques officielles partagent un identifiant stable lorsque des liens ou identifiants officiels ou la structure des archives établissent leur relation. Chaque version conserve sa langue, son URL, son texte et ses preuves. Une publication bilingue indissociable peut constituer une seule version. Les composantes d’une même séance ou d’un même rapport parlementaire partagent une identité et conservent leurs URL d’origine. Le passage contextualisé constitue l’unité d’interprétation des discours.
 
-Le corpus comprend des publications de politique publique ainsi que des documents administratifs ou opérationnels qui rendent compte de leur mise en œuvre. Le périmètre des sources configurées comprend l’index bilingue des documents d’information du Bureau du Conseil privé; seules les pages de breffage indexées qui présentent un contenu substantiel sur Haïti sont soumises à l’examen humain.
+Une source officielle établit une provenance institutionnelle. L’authenticité, la crédibilité, la représentativité et le sens dépendent des conditions de production, de sélection et de conservation du document, ainsi que de sa fonction, de son auteur, de son destinataire et de son contexte (Scott 1990; Schwartz et Cook 2002; Bowen 2009). Un communiqué atteste une annonce. Un règlement ou une décision formelle peut établir une autorisation dans les limites qu’il précise. Une fiche d’opération ou un rapport annuel décrit une activité rapportée. Une évaluation formule des constats et des jugements à lire à la lumière de ses critères et de ses preuves. Le type, l’émetteur, les dates, la source originale et les extraits contextualisés permettent ces distinctions. Les tables d’engagement relient déjà des documents aux actions et conservent les rôles probants et les extraits.
 
-La `source` désigne le connecteur ou la collection officielle par lesquels le document a été découvert. Elle peut différer de l’institution qui a produit le document. Le `document_type` désigne sa forme administrative ou éditoriale précise et se situe à un niveau plus détaillé que la famille documentaire. Source, institution, famille et type de document sont donc des variables distinctes.
+La publication, l’événement et la modification de page ont des champs distincts. Pour les nouveaux traitements, un début d’événement documenté prime pour les actions datées, puis vient la publication ou, à défaut, un millésime justifié lorsqu’il est disponible. Une date de modification seule laisse l’année analytique incertaine. Les dates déjà révisées demeurent traçables dans le corpus et le journal des modifications.
 
-Les dates de publication, les dates de modification des pages et les dates d’opération ou d’événement sont conservées séparément. L’année analytique correspond au début de l’opération pour les documents opérationnels et, dans les autres cas, à la date de publication officielle; une date incertaine demeure explicitement incertaine plutôt que d’être déduite de métadonnées sans rapport direct.
+## Codage et comparaison
 
-## Identité documentaire et versions en langues officielles
+La sélection tient compte de la provenance officielle canadienne, de la période étudiée et de la pertinence substantielle pour Haïti et pour l’engagement canadien en matière de sécurité et d’intervention. À l’échelle du passage, un concept est confirmé lorsque le passage, lu dans son contexte, correspond à sa définition (Bowen 2009; Grimmer et Stewart 2013).
 
-Les valeurs stables de `document_id` identifient les documents logiques. Les versions officielles anglaise et française ne partagent une identité que lorsque des liens, des identifiants de publication ou une structure archivistique faisant autorité établissent leur relation; la seule ressemblance des titres ne suffit pas. Chaque version conserve son `version_id`, sa langue, son titre, son URL et son texte extrait. Une publication réellement bilingue peut demeurer une seule version bilingue lorsque le document officiel ne permet pas une séparation fiable.
+Dans un rapport parlementaire, les propos cités sont attribués à la personne ou à l’organisme qui a témoigné. Les constats et recommandations formulés dans le rapport sont attribués au comité ou au sous-comité. Une déclaration gouvernementale atteste la position qu’elle exprime. Un document de mise en œuvre rend compte d’une activité telle qu’elle est rapportée, et une évaluation étaye des constats dans les limites de ses preuves et de ses critères (Scott 1990; Bowen 2009).
 
-L’identité des publications parlementaires historiques repose sur le parlement, la session, le type de publication et le numéro de séance ou de rapport. Les composantes archivistiques page par page d’une même publication partagent une identité logique, tandis que leurs URL demeurent une provenance explicite. Les lois consolidées restent distinctes des règlements et modifications initialement publiés dans la *Gazette du Canada*.
+Des expressions bilingues configurées proposent des concepts à partir de paragraphes, sections, extraits ou fenêtres délimitées portant sur Haïti. Le texte intégral conservé peut servir de contexte pour un document consacré à Haïti. Une révision humaine confirme ou écarte les propositions. La relation entre document logique et concept est comptée une seule fois, avec des preuves conservées séparément par langue. Le codage distingue les concepts confirmés, les révisions en attente, les propositions examinées puis écartées et les cas sans correspondance configurée. Le codage spatial utilise également des propositions contextualisées et des décisions humaines. La validation en contexte et l’examen des formulations propres à chaque langue contribuent à la validité de la mesure (Grimmer et Stewart 2013; Baden et al. 2022).
 
-## Inclusion, exclusion et révision humaine
+Les comparaisons temporelles tiennent compte de la composition par institution, genre, langue et route d’archive. Les effectifs du corpus décrivent la couverture documentaire et les effectifs des engagements décrivent les actions étayées par les preuves sélectionnées. Une période vide signale une lacune du corpus disponible. La page des [limites](limitations.qmd) précise les contraintes d’interprétation.
 
-Les nouveaux documents logiques entrent dans une table de révision durable. Les réviseurs humains retiennent ou rejettent chaque document et peuvent inscrire des notes, leur identité et un horodatage. La décision s’applique au document logique et se propage uniquement à ses versions officielles vérifiées. Le corpus actif contient les versions des documents retenus; les documents rejetés ou exclus à l’étape diagnostique demeurent vérifiables à l’extérieur du corpus.
+## Reproductibilité
 
-Les index, pages de navigation, tables des matières, corrections éditoriales, avis de discussion future, adoptions formelles d’un rapport déjà retenu et mentions incidentes ne satisfont pas au seuil d’inclusion substantielle. Leur exclusion ne signifie pas qu’ils sont dépourvus d’intérêt historique hors de ce corpus.
+Reproduire les résultats d’une version archivée suppose d’utiliser son code, sa configuration, ses tables révisées et son environnement logiciel. Une nouvelle collecte sur le Web interroge des sources et des interfaces susceptibles de changer. Évaluer l’accord entre personnes qui codent exige un codage indépendant des mêmes passages et une comparaison des jugements. Le projet conserve les décisions de révision, les diagnostics et les modifications pour permettre l’audit de l’analyse. Les futures acquisitions par le pipeline conservent les réponses reçues et leurs manifestes d’acquisition. Cette démarche associe le versionnage des entrées à la documentation de la collecte et à la gestion des données (Sandve et al. 2013; Wilson et al. 2017; Bibeau-Gagnon, Cloutier et Dufresne 2026, v. 0.9; Cloutier et Gilbert 2026, chap. 4).
 
-## Institutions, familles documentaires et types
+## Références
 
-L’institution désigne l’organisation publique officiellement responsable de la publication ou de la production d’un document. Elle est déterminée à partir de la page officielle, des métadonnées ou de l’en-tête du document, et non des organisations simplement mentionnées dans le texte.
-
-La classification institutionnelle identifie les lieux officiels où la sécurité et l’intervention concernant Haïti sont produites, débattues, autorisées, financées, mises en œuvre ou évaluées. Elle permet d’observer l’évolution des responsabilités entre le Parlement, la diplomatie, la défense, la police, le développement et les finances publiques. Elle classe une production documentaire observable, et non une intention institutionnelle présumée.
-
-La famille documentaire est une catégorie générale regroupant les documents selon le principal domaine ou instrument officiel par lequel la sécurité et l’intervention canadiennes en Haïti sont documentées. Elle ne décrit ni la position politique du document ni l’ensemble des sujets qu’il contient. Un document peut appartenir à plusieurs familles lorsque plusieurs domaines y sont représentés de manière substantielle.
-
-Les familles sont retenues selon leur observabilité documentaire, leur récurrence entre les documents ou les périodes, leur comparabilité longitudinale et leur pertinence pour l’étude de la manière dont la sécurité et l’intervention ont été débattues, autorisées, financées, annoncées, mises en œuvre ou évaluées. Les codes actifs de `config/families.csv` sont :
-
-- `defence_policy` : livres blancs, politiques de défense, énoncés stratégiques et documents de mise en œuvre;
-- `parliament` : débats parlementaires, témoignages, rapports, motions et publications connexes;
-- `development` : politiques, programmes, évaluations et publications de développement et de coopération;
-- `armed_forces` : opérations, missions et archives des Forces armées canadiennes;
-- `rcmp` : publications de la GRC et documents sur les missions policières internationales;
-- `statements` : discours ministériels, déclarations, communiqués et comptes rendus officiels;
-- `regional_strategy` : stratégies et cadres officiels concernant les Amériques, les Caraïbes ou une autre configuration régionale pertinente;
-- `sanctions` : règlements, annonces, examens et mesures connexes en matière de sanctions;
-- `public_finance` : budgets, budgets des dépenses, comptes publics et documents de dépenses.
-
-Les familles ne sont pas mutuellement exclusives.
-
-## Codage des concepts analytiques
-
-Le vocabulaire contrôlé bilingue identifie des concepts explicites liés à la sécurité dans les textes officiels retenus. Les expressions régulières configurées sont recherchées dans les paragraphes ou sections concernant Haïti, les passages de pertinence conservés ou les contextes bornés autour de références à Haïti ou aux Haïtiens. Le texte intégral ne peut être utilisé que lorsque le titre et la structure établissent que le document est consacré à Haïti. Un titre, une institution, une famille ou un type de document ne produit pas à lui seul une proposition conceptuelle.
-
-Les propositions sont consolidées au niveau `document_id + concept`, et les preuves anglaises et françaises sont conservées séparément. La révision humaine confirme ou rejette chaque proposition. Les concepts confirmés sont ensuite consolidés au niveau du document logique, triés de manière déterministe et propagés de façon identique à toutes les versions en langues officielles.
-
-Quatre états distinguent le résultat :
-
-- `confirmed` : au moins un concept est confirmé;
-- `pending_review` : au moins une proposition attend une révision;
-- `reviewed_no_confirmed_concept` : les propositions ou attributions antérieures ont été révisées, mais toutes ont été rejetées;
-- `no_configured_match` : la correspondance contextuelle n’a produit aucune proposition.
-
-Le corpus achevé contient 151 documents logiques : 91 `confirmed`, un `pending_review`, 30 `reviewed_no_confirmed_concept` et 29 `no_configured_match`. Il comprend 184 relations document–concept confirmées. Le tableau documentaire et la carte thermique utilisent uniquement les concepts confirmés; les documents en attente ne sont pas traités comme des documents ayant zéro concept.
-
-Les documents sans concept confirmé demeurent dans le corpus parce que l’inclusion substantielle est déterminée indépendamment du codage conceptuel. Une publication pertinente peut documenter des opérations, des dépenses, des institutions ou une intervention sans employer le vocabulaire sélectionné. Retirer ces documents reviendrait à sélectionner le corpus en fonction des concepts mesurés, et l’absence d’un concept confirmé ne prouve pas que l’idée sous-jacente est absente.
-
-## Codage spatial
-
-Le codage spatial commence par des propositions lexicales bilingues situées dans un contexte concernant Haïti. Les occurrences sont consolidées au niveau `document_id + dimension + proposed_code`, et les preuves anglaises et françaises sont conservées séparément. Des réviseurs humains confirment ou rejettent chaque proposition. Les mentions géographiques sont rejetées lorsqu’elles ne structurent pas l’action ou la relation documentée, notamment les noms de lieux incidents, les affiliations, les formules administratives ou les références à un autre pays.
-
-La révision spatiale achevée contient 160 propositions confirmées et 62 rejetées, sans aucune proposition en attente.
-
-La constellation des configurations spatiales utilise uniquement les codages confirmés et compte chaque `document_id` logique une seule fois pour une période et un code donnés. Il s’agit d’une vue schématique et non géographique : la force des liens représente le nombre de documents distincts qui les étayent, tandis que la position et la distance ne représentent ni la localisation géographique ni l’importance causale.
-
-## Codage des engagements et visualisations
-
-Le tableau de bord organise ses vues analytiques en quatre perspectives : les engagements, les configurations spatiales, les discours et concepts, ainsi que les institutions et instruments. Ces perspectives réorganisent le même corpus révisé sans modifier l’inclusion documentaire ni les classifications analytiques.
-
-Le tableau des engagements constitue une couche analytique révisée au-dessus du corpus retenu. `engagements.csv` identifie les actions canadiennes documentées, `engagement_documents.csv` relie les documents retenus qui les étayent et `engagement_instruments.csv` consigne les instruments observables. Un `document_id` identifie une publication; un `engagement_id` identifie une action. Une publication ne devient une preuve d’engagement que lorsqu’elle documente explicitement cette action.
-
-Le tableau utilise six couches : opérations militaires, activité policière, développement et soutien institutionnel, action diplomatique et multilatérale, sanctions et réglementation, et assistance financière ou humanitaire. Un même engagement peut apparaître dans plusieurs couches lorsque plusieurs instruments sont documentés. Les points représentent des engagements plutôt que des documents, et leur densité ne mesure pas l’intensité de l’intervention.
-
-Les couches montrent la sédimentation, la coexistence et la combinaison modulaire des instruments documentés. Leur ordre vertical n’implique ni hiérarchie ni dépendance causale.
-
-Les autres vues du tableau de bord comptent des documents logiques distincts et utilisent les institutions, familles, dates, langues et concepts confirmés au niveau du document révisé. Les pourcentages décrivent le corpus retenu plutôt que des niveaux externes d’activité gouvernementale.
-
-## Reproductibilité, piste d’audit et environnement de développement
-
-Les fichiers de configuration définissent le cas, la période, les sources officielles, les familles documentaires et les vocabulaires contrôlés. Des tables distinctes conservent les candidats, les décisions documentaires, le corpus retenu, les décisions conceptuelles et spatiales, le codage des engagements, les diagnostics de récupération et les changements de validation. Les identités stables et les registres d’audit cumulatifs rendent vérifiables les ajouts, retraits, changements de métadonnées et propagations de codage révisés.
-
-Les principaux fichiers de données publics sont :
-
-- `data/candidates.csv` : versions candidates validées sur le contenu;
-- `data/review.csv` : décisions faisant autorité au niveau du document logique;
-- `data/corpus.csv` : versions retenues en langues officielles;
-- `data/concept_decisions.csv` : décisions conceptuelles faisant autorité et preuves associées;
-- `data/spatial_review_queue.csv` : décisions spatiales consolidées et preuves associées;
-- `data/concepts.csv` : vocabulaire analytique publiable;
-- `data/retrieval_diagnostics.csv` : résultats de récupération et de validation;
-- `data/validation_changes.csv` : piste d’audit de la réconciliation et de la validation.
-
-Le projet est développé en R dans l’environnement Positron, avec l’aide d’OpenAI Codex pour la programmation, les tests et la documentation. Les chercheurs demeurent responsables de la révision du corpus, du codage analytique et des choix méthodologiques.
+- Baden, C., Pipal, C., Schoonvelde, M., & van der Velden, M. A. C. G. (2022). Three gaps in computational text analysis methods for social sciences: A research agenda. *Communication Methods and Measures*, 16(1), 1–18. [DOI](https://doi.org/10.1080/19312458.2021.2015574)
+- Bibeau-Gagnon, A., Cloutier, A., & Dufresne, Y. (dir.). (2026). *Outils de recherche en sciences sociales numériques : de l’idéation à la publication scientifique* (v. 0.9). CLESSN, Université Laval. [Version en ligne](https://clessn.github.io/livre-outils/)
+- Biber, D. (1993). Representativeness in corpus design. *Literary and Linguistic Computing*, 8(4), 243–257. [DOI](https://doi.org/10.1093/llc/8.4.243)
+- Bowen, G. A. (2009). Document analysis as a qualitative research method. *Qualitative Research Journal*, 9(2), 27–40. [DOI](https://doi.org/10.3316/QRJ0902027)
+- Cloutier, A., & Gilbert, J. (2026). Outils de gestion de données : de l’entreposage personnel à la science ouverte. Dans A. Bibeau-Gagnon, A. Cloutier et Y. Dufresne (dir.), *Outils de recherche en sciences sociales numériques* (v. 0.9, chap. 4). [Chapitre](https://clessn.github.io/livre-outils/chapitre_4.html)
+- Grimmer, J., & Stewart, B. M. (2013). Text as data: The promise and pitfalls of automatic content analysis methods for political texts. *Political Analysis*, 21(3), 267–297. [DOI](https://doi.org/10.1093/pan/mps028)
+- King, G., Keohane, R. O., & Verba, S. (1994). *Designing Social Inquiry: Scientific Inference in Qualitative Research*. Princeton University Press. [Édition originale](https://www.jstor.org/stable/j.ctt7sfxj)
+- Sandve, G. K., Nekrutenko, A., Taylor, J., & Hovig, E. (2013). Ten simple rules for reproducible computational research. *PLOS Computational Biology*, 9(10), e1003285. [DOI](https://doi.org/10.1371/journal.pcbi.1003285)
+- Schwartz, J. M., & Cook, T. (2002). Archives, records, and power: The making of modern memory. *Archival Science*, 2, 1–19. [DOI](https://doi.org/10.1007/BF02435628)
+- Scott, J. (1990). *A Matter of Record: Documentary Sources in Social Research*. Polity Press. [Notice](https://wellcomecollection.org/works/ces28ybz)
+- Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., & Teal, T. K. (2017). Good enough practices in scientific computing. *PLOS Computational Biology*, 13(6), e1005510. [DOI](https://doi.org/10.1371/journal.pcbi.1005510)

@@ -49,3 +49,6 @@ secrets*
 
 /.quarto/
 **/*.quarto_ipynb
+/audit-corpus.md
+/data/pdf_recovery_review.csv
+/scripts/apply_targeted_audit.R

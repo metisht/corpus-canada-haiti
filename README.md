@@ -4,7 +4,9 @@ A longitudinal corpus examining how Canadian official institutions have represen
 
 ## Install
 
-Requires R 4.2+ and Quarto. From this folder:
+Use R and Quarto from the repository folder. The validation environment used R 4.6.1 (Windows UCRT, UTF-8) and Quarto 1.11.9. Direct package versions were yaml 2.3.12, httr2 1.3.0, rvest 1.0.5, xml2 1.6.0, jsonlite 2.0.0, pdftools 3.9.1, digest 0.6.39, readr 2.2.0, dplyr 1.2.1, tidyr 1.3.2, stringr 1.6.0, ggplot2 4.0.3, plotly 4.12.1, knitr 1.52 and rmarkdown 2.32. The installer installs missing packages from CRAN. It does not pin direct or transitive versions. For a release archive, retain the code revision, reviewed CSVs, configuration, output and `sessionInfo()` together.
+
+Install missing packages:
 
 ```powershell
 & 'C:\Program Files\R\R-4.6.1\bin\Rscript.exe' scripts/install_packages.R
@@ -13,6 +15,8 @@ Requires R 4.2+ and Quarto. From this folder:
 If `Rscript` is already on `PATH`, the shorter `Rscript scripts/install_packages.R` works.
 
 ## Crawl, review, and render
+
+For each future crawler run, keep the complete `data/raw/run_*/` directory with the release inputs outside the Git checkout. Its `acquisition.json` and copied configuration document the effective parameters. Each JSON file in `manifest/` records a response's requested and final URL, acquisition time, status, content type, byte count, SHA-256 and relative payload path. The POST records also include the search form. Verify archived payloads using `digest::digest(path, algo = "sha256", file = TRUE)`. Cache hits can reuse material from earlier runs. Keep the earlier archive when available. A fresh retrieval, including one requested with `--force`, is a new acquisition with its own timestamp. Earlier extractions may lack original response bodies.
 
 The obvious crawler command is deliberately capped at five valid logical documents per source; the cap is not global:
 
@@ -38,7 +42,7 @@ Parliamentary identity uses parliament, session, publication type, and sitting o
 
 Defence-policy discovery starts from official National Defence presentation and Government of Canada Publications catalogue pages and follows their published PDF and language links. Retrieved policies remain subject to the same temporal and substantive-Haiti criteria as other documents.
 
-Spatial coding begins with bilingual lexical proposals drawn from retained text. `data/spatial_review.csv` preserves occurrence-level evidence, while `data/spatial_review_queue.csv` consolidates review at `document_id + dimension + proposed_code`. A human reviewer confirms or dismisses each proposal; generic terms do not qualify without an observable spatial relation involving Haiti. Typical dismissals are incidental geography, an affiliation or job title, regulatory boilerplate, a term concerning another country or relationship, or insufficient context. The completed queue contains 160 `confirm`, 62 `dismiss`, and 0 `pending` decisions.
+Spatial coding begins with bilingual lexical proposals drawn from retained text. `data/spatial_review.csv` preserves occurrence-level evidence, while `data/spatial_review_queue.csv` consolidates review at `document_id + dimension + proposed_code`. A human reviewer confirms or dismisses each proposal; generic terms do not qualify without an observable spatial relation involving Haiti. Typical dismissals are incidental geography, an affiliation or job title, regulatory boilerplate, a term concerning another country or relationship, or insufficient context.
 
 Haiti sanctions are collected in three linked but distinct documentary layers: Global Affairs Canada policy and announcement pages, original *Canada Gazette* instruments, and consolidated Justice Laws regulations. A Global Affairs Canada sanctions page does not need to be a regulation to qualify.
 
