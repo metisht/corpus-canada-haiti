@@ -13,6 +13,8 @@ website:
         text: Methodology
       - href: limitations.qmd
         text: Limitations
+      - href: publications.qmd
+        text: Publications and resources
   page-footer: "Open academic corpus — always consult the linked official record."
 
 format:

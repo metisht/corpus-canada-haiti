@@ -5,14 +5,15 @@
 document.addEventListener('DOMContentLoaded', () => {
   const inFrench = location.pathname.includes('/fr/');
   const file = location.pathname.split('/').pop() || 'index.html';
-  const navLinks = [...document.querySelectorAll('.navbar-nav .nav-link')].slice(0, 3);
-  const labels = inFrench ? ['Corpus', 'Méthodologie', 'Limites'] : ['Corpus', 'Methodology', 'Limitations'];
-  const pages = ['index.html', 'methodology.html', 'limitations.html'];
+  const pages = ['index.html', 'methodology.html', 'limitations.html', 'publications.html'];
+  const labels = inFrench ? ['Corpus', 'Méthodologie', 'Limites', 'Publications et ressources']
+    : ['Corpus', 'Methodology', 'Limitations', 'Publications and resources'];
+  const navLinks = [...document.querySelectorAll('.navbar-nav .nav-link')].slice(0, pages.length);
   // Quarto builds one navbar; replace its labels and preserve page equivalence.
   navLinks.forEach((link, index) => {
     const text = link.querySelector('.menu-text');
     if (text) text.textContent = labels[index];
-    link.href = inFrench ? pages[index] : pages[index];
+    link.href = pages[index];
   });
 
   const brand = document.querySelector('.navbar-brand');

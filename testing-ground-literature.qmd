@@ -1,0 +1,24 @@
+---
+title: "Literature Search Pathways"
+lang: en
+---
+
+[Back to Publications and resources](publications.qmd)
+
+These three ResearchRabbit pathways support *Testing Ground*, a work in preparation on the genealogy of Canadian security governance.
+
+## Three complementary pathways
+
+1. **Start from an article.** Explore related references from Walby and Monaghan (2011), “Haitian Paradox…”. [Open the pathway from Walby and Monaghan](https://app.researchrabbit.ai/search/376fdcc7-ea69-49b6-ab71-60d7f298ea1e/209738aa-456e-4236-b900-11669eb47581/grow).
+2. **Start with keywords, then explore from an article.** The initial query “Canada Haiti security development” was followed by exploration from Baranyi (2014). [Open the pathway from Baranyi](https://app.researchrabbit.ai/search/bc19aad3-6c3f-4022-bcfd-569bcf651f73/b6914e41-44ea-4164-9f76-46ba2d787252/grow).
+3. **Explore an expanded set of references.** Use the expanded *Testing Ground* collection as the starting point. [Open the pathway from the expanded set](https://app.researchrabbit.ai/search/befda499-c8ad-479c-ba22-a0309289f41a/grow).
+
+Together, these pathways illustrate different ways to explore the literature. On their own, they do not constitute a systematic review.
+
+## Related collections
+
+- *Testing Ground* focuses on the genealogy of Canadian security governance.
+- *At Arm’s Length* focuses on indirect governance and security assistance relationships.
+- *Lignes de mire* supports the construction of the shared documentary corpus.
+
+The collections remain hosted on ResearchRabbit. The three links above lead to exploration pathways.

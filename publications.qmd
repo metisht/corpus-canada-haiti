@@ -1,0 +1,40 @@
+---
+title: "Publications and resources"
+lang: en
+strip-comments: true
+---
+
+Research outputs and methodological resources associated with the Canada–Haiti corpus.
+
+## Digital Research Tool: Research Rabbit
+
+**Video tutorial · In French**
+
+Created for Adrien Cloutier’s POL-6078 course, this tutorial uses the Canada–Haiti corpus project to demonstrate collections, citation exploration, research alerts, and differences between the free and paid versions.
+
+{{< video https://www.youtube.com/watch?v=_cYp2_u-riI >}}
+
+[Watch on YouTube](https://www.youtube.com/watch?v=_cYp2_u-riI)
+
+## Testing Ground
+
+Work in preparation on the genealogy of Canadian security governance.
+
+[Read Testing Ground (PDF)](<assets/publications/PatriciaCamilien_Testing Ground.pdf>)
+
+[Literature Search Pathways](testing-ground-literature.qmd)
+
+<!--
+Reusable entry template:
+
+## [Title]
+
+**Format:** [Article, report, presentation, video, or other format]
+
+[Short description]
+
+**Date:** [Date as documented]
+**Text status:** [Published, accepted, preprint, working paper, or other status]
+
+[Read, download, or watch](Official URL)
+-->

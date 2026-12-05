@@ -1,0 +1,24 @@
+---
+title: "Parcours de recherche bibliographique"
+lang: fr
+---
+
+[Retour à Publications et ressources](publications.qmd)
+
+Ces trois parcours ResearchRabbit accompagnent *Testing Ground*, un travail en préparation sur la généalogie de la gouvernance sécuritaire canadienne.
+
+## Trois parcours complémentaires
+
+1. **Partir d’un article.** Explorer les références liées à l’article de Walby et Monaghan (2011), « Haitian Paradox… ». [Ouvrir le parcours à partir de Walby et Monaghan](https://app.researchrabbit.ai/search/376fdcc7-ea69-49b6-ab71-60d7f298ea1e/209738aa-456e-4236-b900-11669eb47581/grow).
+2. **Partir de mots-clés, puis explorer à partir d’un article.** La recherche initiale « Canada Haiti security development » a été suivie d’une exploration à partir de Baranyi (2014). [Ouvrir le parcours à partir de Baranyi](https://app.researchrabbit.ai/search/bc19aad3-6c3f-4022-bcfd-569bcf651f73/b6914e41-44ea-4164-9f76-46ba2d787252/grow).
+3. **Explorer un ensemble de références enrichi.** Prendre comme point de départ la collection *Testing Ground* enrichie. [Ouvrir le parcours à partir de cet ensemble](https://app.researchrabbit.ai/search/befda499-c8ad-479c-ba22-a0309289f41a/grow).
+
+Ces parcours illustrent différentes façons d’explorer la littérature. Ils ne constituent pas à eux seuls une revue systématique.
+
+## Collections associées
+
+- *Testing Ground* porte sur la généalogie de la gouvernance sécuritaire canadienne.
+- *At Arm’s Length* porte sur la gouvernance indirecte et les relations d’assistance sécuritaire.
+- *Lignes de mire* contribue à la constitution du corpus documentaire partagé.
+
+Les collections restent hébergées sur ResearchRabbit. Les trois liens ci-dessus mènent aux parcours d’exploration.
