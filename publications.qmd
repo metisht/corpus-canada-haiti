@@ -18,7 +18,7 @@ Created for Adrien Cloutierâ€™s POL-6078 course, this tutorial uses the Canadaâ€
 
 ## Testing Ground
 
-Work in preparation on the genealogy of Canadian security governance.
+Working paper on the genealogy of Canadian security governance.
 
 [Read Testing Ground (PDF)](<assets/publications/PatriciaCamilien_Testing Ground.pdf>)
 
