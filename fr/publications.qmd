@@ -24,6 +24,18 @@ Travail en préparation sur la généalogie de la gouvernance sécuritaire canad
 
 [Parcours de recherche bibliographique](testing-ground-literature.qmd)
 
+## Remise finale de site web
+
+*Construire un corpus numérique sur la sécurité et l’intervention canadiennes en Haïti*
+
+Patricia Camilien · 11 décembre 2026 · Document en français
+
+Présentation du corpus Canada–Haïti, de ses questions de recherche, de sa constitution et de son interface numérique, ainsi que des améliorations apportées depuis novembre.
+
+[Lire le document (PDF)](<../assets/publications/PatriciaCamilien_Site web du corpus.pdf>)
+
+- [Première itération du site — 23 octobre 2026 (PDF)](<../assets/publications/PatriciaCamilien_Première itération du site du campus.pdf> "Première itération de site web — Construire un corpus numérique sur la sécurité et l’intervention canadiennes en Haïti")
+
 <!--
 Modèle réutilisable pour chaque entrée :
 
