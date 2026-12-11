@@ -10,7 +10,7 @@ Travaux de recherche et ressources méthodologiques associés au corpus Canada�
 
 **Capsule vidéo**
 
-Capsule réalisée pour le cours POL-6078 d’Adrien Cloutier. La démonstration s’appuie sur le corpus Canada–Haïti pour présenter les collections, l’exploration des citations, la veille et les différences entre les versions gratuite et payante.
+Capsule réalisée pour le cours POL-6078 — Outils numériques en sciences sociales, donné par Adrien Cloutier. La démonstration s’appuie sur le corpus Canada–Haïti pour présenter les collections, l’exploration des citations, la veille et les différences entre les versions gratuite et payante.
 
 {{< video https://www.youtube.com/watch?v=_cYp2_u-riI >}}
 

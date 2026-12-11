@@ -10,7 +10,7 @@ Research outputs and methodological resources associated with the Canada–Haiti
 
 **Video tutorial · In French**
 
-Created for Adrien Cloutier’s POL-6078 course, this tutorial uses the Canada–Haiti corpus project to demonstrate collections, citation exploration, research alerts, and differences between the free and paid versions.
+Created for Adrien Cloutier’s POL-6078 course, Outils numériques en sciences sociales, this tutorial uses the Canada–Haiti corpus project to demonstrate collections, citation exploration, research alerts, and differences between the free and paid versions.
 
 {{< video https://www.youtube.com/watch?v=_cYp2_u-riI >}}
 
