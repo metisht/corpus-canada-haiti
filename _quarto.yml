@@ -4,6 +4,7 @@ project:
   output-dir: _site
 
 website:
+  favicon: assets/favicon.png
   title: "Canada–Haiti: Official Discourse and Policy Corpus"
   navbar:
     left:
